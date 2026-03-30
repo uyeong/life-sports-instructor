@@ -1,0 +1,10 @@
+{
+  "name": "스포츠지도사 문제풀이",
+  "short_name": "문제풀이",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "ko",
+  "description": "스포츠지도사 기출 문제풀이 및 오답노트 PWA"
+}

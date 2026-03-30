@@ -7,3 +7,24 @@ export type {
   ExamSubject,
   WrittenExam,
 } from "./exam";
+
+export type {
+  AnswerCorrection,
+  AppStorageState,
+  AttemptRecord,
+  ExamSession,
+  ExamVariant,
+  ExportPayload,
+  GradeSummary,
+  GradeStatus,
+  LicenseType,
+  PracticeMode,
+  Profile,
+  ProfileData,
+  QuestionGradeResult,
+  QuestionRef,
+  RoutePath,
+  SessionQuestion,
+  SubjectGradeSummary,
+  WrongNoteItem,
+} from "./app";
