@@ -1,9 +1,17 @@
 const CACHE_NAME = "lsi-app-shell-v1";
-const SHELL_FILES = ["/", "/index.html", "/manifest.webmanifest"];
+
+function getScopeUrl(path = "") {
+  return new URL(path, self.registration.scope).toString();
+}
+
+function getScopePath(path = "") {
+  return new URL(path, self.registration.scope).pathname;
+}
 
 self.addEventListener("install", (event) => {
+  const shellFiles = [getScopeUrl(""), getScopeUrl("index.html"), getScopeUrl("manifest.webmanifest")];
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(SHELL_FILES)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(shellFiles)).then(() => self.skipWaiting())
   );
 });
 
@@ -27,7 +35,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.pathname.startsWith("/exams/") || url.pathname.startsWith("/originals/")) {
+  if (url.pathname.includes("/exams/") || url.pathname.includes("/originals/")) {
     return;
   }
 
@@ -41,7 +49,7 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(async () => {
           const cached = await caches.match(request);
-          return cached || caches.match("/index.html");
+          return cached || caches.match(getScopePath("index.html"));
         })
     );
     return;

@@ -1,7 +1,8 @@
 {
   "name": "스포츠지도사 문제풀이",
   "short_name": "문제풀이",
-  "start_url": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
