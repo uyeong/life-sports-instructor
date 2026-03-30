@@ -110,6 +110,15 @@ function buildAssetAltText(params: {
   return `${getSubjectLabel(params.subjectCode)} ${params.questionNumber}번(${params.questionId}) 원문 이미지 ${params.assetOrder}`;
 }
 
+function resolveAssetPath(path: string): string {
+  if (/^(?:https?:)?\/\//.test(path)) {
+    return path;
+  }
+
+  const normalizedPath = path.startsWith("/") ? path.slice(1) : path;
+  return `${import.meta.env.BASE_URL}${normalizedPath}`;
+}
+
 function createEmptyProfileName(): string {
   return "";
 }
@@ -1099,7 +1108,7 @@ export default function App() {
                     .map((asset) => (
                       <img
                         key={asset.id}
-                        src={asset.path}
+                        src={resolveAssetPath(asset.path)}
                         alt={buildAssetAltText({
                           subjectCode: question.ref.subjectCode,
                           questionNumber: question.number,
@@ -1268,7 +1277,7 @@ export default function App() {
                     .map((asset) => (
                         <img
                           key={asset.id}
-                          src={asset.path}
+                          src={resolveAssetPath(asset.path)}
                           alt={buildAssetAltText({
                             subjectCode: result.ref.subjectCode,
                             questionNumber: question.number,
