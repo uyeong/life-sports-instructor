@@ -1,0 +1,7911 @@
+{
+  "id": "2024-2nd-written-a",
+  "title": "2024년도 2급류 스포츠지도사 필기시험 A형",
+  "year": 2024,
+  "examDate": "2024-04-27",
+  "license": "2급류 스포츠지도사",
+  "type": "A",
+  "sourceFile": "2024년 2급류 스포츠지도사 필기시험 A형(KSPO).pdf",
+  "subjects": [
+    {
+      "code": "11",
+      "name": "스포츠사회학",
+      "questions": [
+        {
+          "id": "11-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-01-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                20.0,
+                128.2,
+                354.2,
+                348.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "11-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-02-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                20.0,
+                347.8,
+                354.2,
+                501.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-03-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                20.0,
+                500.0,
+                354.2,
+                671.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "11-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-04-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                20.0,
+                670.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "11-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-05-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                374.2,
+                69.0,
+                708.8,
+                259.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "11-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-06-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                374.2,
+                258.0,
+                708.8,
+                436.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-07-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                374.2,
+                435.8,
+                708.8,
+                596.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "11-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-08-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                374.2,
+                595.8,
+                708.8,
+                775.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "11-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-09-1.png",
+              "pdfPage": 2,
+              "bbox": [
+                374.2,
+                774.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "11-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-10-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                249.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "11-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-11-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                20.0,
+                248.8,
+                354.2,
+                401.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "11-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-12-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                20.0,
+                400.8,
+                354.2,
+                633.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "11-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-13-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                20.0,
+                632.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-14-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                229.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-15-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                374.2,
+                228.0,
+                708.8,
+                360.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "11-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-16-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                374.2,
+                359.5,
+                708.8,
+                509.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "11-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-17-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                374.2,
+                508.5,
+                708.8,
+                747.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "11-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-18-1.png",
+              "pdfPage": 3,
+              "bbox": [
+                374.2,
+                746.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            3
+          ],
+          "assets": [
+            {
+              "id": "11-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-19-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                273.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "11-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "11-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/11-20-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                20.0,
+                272.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "22",
+      "name": "스포츠교육학",
+      "questions": [
+        {
+          "id": "22-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "22-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-01-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                291.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "22-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-02-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                374.2,
+                290.8,
+                708.8,
+                436.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "22-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-03-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                374.2,
+                435.8,
+                708.8,
+                674.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "22-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-04-1.png",
+              "pdfPage": 4,
+              "bbox": [
+                374.2,
+                673.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "22-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-05-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                20.0,
+                134.8,
+                354.2,
+                349.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "22-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-06-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                20.0,
+                348.5,
+                354.2,
+                631.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "22-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-07-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                20.0,
+                630.5,
+                354.2,
+                824.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "22-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-08-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                20.0,
+                823.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "22-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-09-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                455.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "22-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-10-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                374.2,
+                454.8,
+                708.8,
+                760.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "22-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-11-1.png",
+              "pdfPage": 5,
+              "bbox": [
+                374.2,
+                759.8,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "22-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-12-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                392.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "22-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-13-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                20.0,
+                391.8,
+                354.2,
+                665.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "22-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-14-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                20.0,
+                664.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "22-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-15-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                374.2,
+                69.0,
+                708.8,
+                80.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "22-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-16-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                492.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "22-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-17-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                374.2,
+                491.0,
+                708.8,
+                813.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "22-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-18-1.png",
+              "pdfPage": 6,
+              "bbox": [
+                374.2,
+                812.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "22-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-19-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                485.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "22-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "22-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/22-20-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                20.0,
+                484.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "33",
+      "name": "스포츠심리학",
+      "questions": [
+        {
+          "id": "33-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-01-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                324.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "33-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-02-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                374.2,
+                323.5,
+                708.8,
+                474.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-03-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                374.2,
+                473.8,
+                708.8,
+                732.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-04-1.png",
+              "pdfPage": 7,
+              "bbox": [
+                374.2,
+                731.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-05-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                321.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-06-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                20.0,
+                320.5,
+                354.2,
+                559.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-07-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                20.0,
+                558.5,
+                354.2,
+                717.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-08-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                20.0,
+                716.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "33-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-09-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                268.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "33-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-10-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                374.2,
+                267.2,
+                708.8,
+                490.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-11-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                374.2,
+                489.5,
+                708.8,
+                819.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-12-1.png",
+              "pdfPage": 8,
+              "bbox": [
+                374.2,
+                818.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-13-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                419.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "33-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-14-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                20.0,
+                418.5,
+                354.2,
+                739.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "33-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-15-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                20.0,
+                738.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "33-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-16-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                225.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "33-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-17-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                374.2,
+                224.8,
+                708.8,
+                387.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "33-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-18-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                374.2,
+                386.5,
+                708.8,
+                631.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "33-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-19-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                374.2,
+                630.8,
+                708.8,
+                778.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "33-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "33-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/33-20-1.png",
+              "pdfPage": 9,
+              "bbox": [
+                374.2,
+                777.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "44",
+      "name": "한국체육사",
+      "questions": [
+        {
+          "id": "44-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "44-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-01-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                20.0,
+                128.2,
+                354.2,
+                386.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "44-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-02-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                20.0,
+                385.2,
+                354.2,
+                576.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "44-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-03-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                20.0,
+                575.5,
+                354.2,
+                793.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "44-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-04-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                20.0,
+                792.0,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "44-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-05-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                374.2,
+                160.0,
+                708.8,
+                243.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "44-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-06-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                374.2,
+                242.5,
+                708.8,
+                407.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "44-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-07-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                374.2,
+                406.0,
+                708.8,
+                570.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "44-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-08-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                374.2,
+                569.2,
+                708.8,
+                797.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "44-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-09-1.png",
+              "pdfPage": 10,
+              "bbox": [
+                374.2,
+                796.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "44-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-10-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                291.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "44-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-11-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                290.2,
+                354.2,
+                417.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "44-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-12-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                416.0,
+                354.2,
+                592.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "44-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-13-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                591.5,
+                354.2,
+                726.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "44-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-14-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                725.0,
+                354.2,
+                808.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "44-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-15-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                20.0,
+                807.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "44-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-16-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                204.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "44-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-17-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                374.2,
+                203.2,
+                708.8,
+                413.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "44-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-18-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                374.2,
+                412.2,
+                708.8,
+                582.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "44-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-19-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                374.2,
+                581.0,
+                708.8,
+                706.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "44-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "44-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/44-20-1.png",
+              "pdfPage": 11,
+              "bbox": [
+                374.2,
+                705.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "55",
+      "name": "운동생리학",
+      "questions": [
+        {
+          "id": "55-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "55-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-01-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                20.0,
+                128.2,
+                354.2,
+                289.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "55-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-02-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                20.0,
+                288.0,
+                354.2,
+                448.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "55-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-03-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                20.0,
+                447.5,
+                354.2,
+                590.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "55-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-04-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                20.0,
+                589.8,
+                354.2,
+                814.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "55-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-05-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                20.0,
+                813.0,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "55-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-06-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                339.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "55-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-07-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                374.2,
+                338.8,
+                708.8,
+                639.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "55-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-08-1.png",
+              "pdfPage": 12,
+              "bbox": [
+                374.2,
+                638.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "55-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-09-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                297.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "55-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-10-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                20.0,
+                296.5,
+                354.2,
+                497.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "55-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-11-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                20.0,
+                496.5,
+                354.2,
+                710.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "55-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-12-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                20.0,
+                709.2,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            3
+          ],
+          "assets": [
+            {
+              "id": "55-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-13-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                241.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "55-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-14-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                374.2,
+                240.0,
+                708.8,
+                531.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "55-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-15-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                374.2,
+                530.5,
+                708.8,
+                725.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "55-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-16-1.png",
+              "pdfPage": 13,
+              "bbox": [
+                374.2,
+                724.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "55-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-17-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                432.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "55-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-18-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                20.0,
+                431.8,
+                354.2,
+                617.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "55-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-19-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                20.0,
+                616.2,
+                354.2,
+                847.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "55-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "55-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/55-20-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                20.0,
+                846.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "66",
+      "name": "운동역학",
+      "questions": [
+        {
+          "id": "66-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "assets": [
+            {
+              "id": "66-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-01-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                272.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-02-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                374.2,
+                271.0,
+                708.8,
+                482.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "66-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-03-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                374.2,
+                481.0,
+                708.8,
+                657.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "66-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-04-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                374.2,
+                656.5,
+                708.8,
+                831.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "66-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-05-1.png",
+              "pdfPage": 14,
+              "bbox": [
+                374.2,
+                830.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "66-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-06-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                296.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-07-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                20.0,
+                295.2,
+                354.2,
+                567.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-08-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                20.0,
+                566.0,
+                354.2,
+                779.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-09-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                20.0,
+                778.2,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-10-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                421.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-11-1.png",
+              "pdfPage": 15,
+              "bbox": [
+                374.2,
+                420.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-12-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                293.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-13-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                20.0,
+                292.8,
+                354.2,
+                680.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            2,
+            3
+          ],
+          "assets": [
+            {
+              "id": "66-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-14-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                20.0,
+                679.0,
+                354.2,
+                845.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-15-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                20.0,
+                844.2,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-16-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                279.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-17-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                374.2,
+                278.5,
+                708.8,
+                478.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "66-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-18-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                374.2,
+                477.5,
+                708.8,
+                662.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "66-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-19-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                374.2,
+                661.2,
+                708.8,
+                846.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "66-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "66-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/66-20-1.png",
+              "pdfPage": 16,
+              "bbox": [
+                374.2,
+                845.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "77",
+      "name": "스포츠윤리",
+      "questions": [
+        {
+          "id": "77-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "77-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-01-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                20.0,
+                128.2,
+                354.2,
+                455.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "77-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-02-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                20.0,
+                454.8,
+                354.2,
+                827.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "77-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-03-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                20.0,
+                826.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "77-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-04-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                374.2,
+                78.2,
+                708.8,
+                152.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "77-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-05-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                374.2,
+                151.5,
+                708.8,
+                743.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "77-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-06-1.png",
+              "pdfPage": 17,
+              "bbox": [
+                374.2,
+                742.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "77-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-07-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                239.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "77-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-08-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                20.0,
+                238.2,
+                354.2,
+                449.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "77-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-09-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                20.0,
+                448.2,
+                354.2,
+                628.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "77-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-10-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                20.0,
+                627.8,
+                354.2,
+                787.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "77-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-11-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                20.0,
+                786.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "77-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-12-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                345.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "assets": [
+            {
+              "id": "77-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-13-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                374.2,
+                344.5,
+                708.8,
+                522.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "77-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-14-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                374.2,
+                521.5,
+                708.8,
+                724.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "77-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-15-1.png",
+              "pdfPage": 18,
+              "bbox": [
+                374.2,
+                723.8,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "77-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-16-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                259.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "77-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-17-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                20.0,
+                258.5,
+                354.2,
+                376.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "77-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-18-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                20.0,
+                375.5,
+                354.2,
+                543.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "77-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-19-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                20.0,
+                542.0,
+                354.2,
+                689.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "77-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "77-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/77-20-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                20.0,
+                688.0,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "01",
+      "name": "특수체육론",
+      "questions": [
+        {
+          "id": "01-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-01-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                299.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "01-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-02-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                374.2,
+                298.0,
+                708.8,
+                487.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-03-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                374.2,
+                486.0,
+                708.8,
+                815.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "01-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-04-1.png",
+              "pdfPage": 19,
+              "bbox": [
+                374.2,
+                814.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-05-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                20.0,
+                69.0,
+                354.2,
+                256.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-06-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                20.0,
+                255.8,
+                354.2,
+                465.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-07-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                20.0,
+                464.5,
+                354.2,
+                699.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "assets": [
+            {
+              "id": "01-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-08-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                20.0,
+                698.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "01-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-09-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                307.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            4
+          ],
+          "assets": [
+            {
+              "id": "01-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-10-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                374.2,
+                306.0,
+                708.8,
+                580.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-11-1.png",
+              "pdfPage": 20,
+              "bbox": [
+                374.2,
+                579.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-12-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                456.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "01-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-13-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                20.0,
+                455.5,
+                354.2,
+                783.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-14-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                20.0,
+                782.0,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-15-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                465.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "assets": [
+            {
+              "id": "01-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-16-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                374.2,
+                464.0,
+                708.8,
+                817.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-17-1.png",
+              "pdfPage": 21,
+              "bbox": [
+                374.2,
+                816.2,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "01-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-18-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                302.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            2,
+            3
+          ],
+          "assets": [
+            {
+              "id": "01-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-19-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                20.0,
+                301.0,
+                354.2,
+                525.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "01-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "01-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/01-20-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                20.0,
+                524.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "name": "유아체육론",
+      "questions": [
+        {
+          "id": "02-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-01-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                395.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "02-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-02-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                374.2,
+                394.2,
+                708.8,
+                591.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-03-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                374.2,
+                590.5,
+                708.8,
+                802.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "02-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-04-1.png",
+              "pdfPage": 22,
+              "bbox": [
+                374.2,
+                801.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "02-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-05-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                316.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "02-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-06-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                20.0,
+                315.2,
+                354.2,
+                625.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "02-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-07-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                20.0,
+                624.0,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-08-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                425.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "02-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-09-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                374.2,
+                424.5,
+                708.8,
+                783.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "02-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-10-1.png",
+              "pdfPage": 23,
+              "bbox": [
+                374.2,
+                782.8,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-11-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                312.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-12-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                20.0,
+                311.8,
+                354.2,
+                723.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "02-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-13-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                20.0,
+                722.2,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "02-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-14-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                322.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "02-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-15-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                374.2,
+                321.5,
+                708.8,
+                604.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "02-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-16-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                374.2,
+                603.8,
+                708.8,
+                786.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-17-1.png",
+              "pdfPage": 24,
+              "bbox": [
+                374.2,
+                785.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "02-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-18-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                375.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "02-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-19-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                20.0,
+                374.8,
+                354.2,
+                676.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "02-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "02-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/02-20-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                20.0,
+                675.8,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "name": "노인체육론",
+      "questions": [
+        {
+          "id": "03-01",
+          "number": 1,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "03-01-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-01-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                374.2,
+                128.2,
+                708.8,
+                250.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-02",
+          "number": 2,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "03-02-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-02-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                374.2,
+                249.8,
+                708.8,
+                437.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-03",
+          "number": 3,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "03-03-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-03-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                374.2,
+                436.2,
+                708.8,
+                626.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-04",
+          "number": 4,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "03-04-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-04-1.png",
+              "pdfPage": 25,
+              "bbox": [
+                374.2,
+                625.0,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-05",
+          "number": 5,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "03-05-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-05-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                20.0,
+                69.0,
+                354.2,
+                80.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-06",
+          "number": 6,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "03-06-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-06-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                285.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-07",
+          "number": 7,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "03-07-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-07-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                20.0,
+                284.8,
+                354.2,
+                469.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-08",
+          "number": 8,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "03-08-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-08-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                20.0,
+                468.2,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-09",
+          "number": 9,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "03-09-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-09-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                374.2,
+                69.0,
+                708.8,
+                80.2
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-10",
+          "number": 10,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "03-10-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-10-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                607.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-11",
+          "number": 11,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "03-11-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-11-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                374.2,
+                606.0,
+                708.8,
+                809.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-12",
+          "number": 12,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "03-12-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-12-1.png",
+              "pdfPage": 26,
+              "bbox": [
+                374.2,
+                808.8,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-13",
+          "number": 13,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "03-13-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-13-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                20.0,
+                79.2,
+                354.2,
+                289.8
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-14",
+          "number": 14,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 4,
+          "assets": [
+            {
+              "id": "03-14-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-14-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                20.0,
+                288.8,
+                354.2,
+                414.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-15",
+          "number": 15,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 3,
+          "assets": [
+            {
+              "id": "03-15-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-15-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                20.0,
+                413.0,
+                354.2,
+                694.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-16",
+          "number": 16,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "03-16-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-16-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                20.0,
+                693.5,
+                354.2,
+                836.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-17",
+          "number": 17,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "03-17-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-17-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                20.0,
+                835.5,
+                354.2,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-18",
+          "number": 18,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 1,
+          "assets": [
+            {
+              "id": "03-18-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-18-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                374.2,
+                79.2,
+                708.8,
+                230.0
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-19",
+          "number": 19,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "assets": [
+            {
+              "id": "03-19-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-19-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                374.2,
+                229.0,
+                708.8,
+                500.5
+              ],
+              "order": 1
+            }
+          ]
+        },
+        {
+          "id": "03-20",
+          "number": 20,
+          "prompt": "[스캔 기반 추출] 문제 이미지를 확인하세요.",
+          "options": [
+            {
+              "id": 1,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 2,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 3,
+              "text": "[이미지/표 선택지 참조]"
+            },
+            {
+              "id": 4,
+              "text": "[이미지/표 선택지 참조]"
+            }
+          ],
+          "answer": 2,
+          "assets": [
+            {
+              "id": "03-20-seg-1",
+              "type": "question-segment",
+              "path": "/exams/2024-2nd-written-a/questions/03-20-1.png",
+              "pdfPage": 27,
+              "bbox": [
+                374.2,
+                499.5,
+                708.8,
+                1012.0
+              ],
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

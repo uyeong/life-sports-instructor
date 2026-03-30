@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+
+# IDE / local tooling
+.idea/
+.claude/
+.agents/
+skills-lock.json
+
+# Python cache / temp
+__pycache__/
+*.pyc
+.ocrtmp/
+tmp-*.png
+
+# OCR assets (local dependency cache)
+.tessdata/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
