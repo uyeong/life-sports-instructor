@@ -52,6 +52,7 @@ import type {
 type ConfigMode = "year";
 type SubjectPickMode = "license-rule" | "single-subject";
 type QuestionSetMode = "year-based" | "all-random";
+type ConfigStep = "setup" | "subjects";
 
 const MODE_LABEL: Record<ConfigMode | "wrong-note", string> = {
   year: "연도/과목 풀이",
@@ -76,6 +77,39 @@ function formatChoices(values: ChoiceNumber[]): string {
   return values.join(", ");
 }
 
+function getFocusMessage(): string {
+  const hour = new Date().getHours();
+  if (hour < 12) {
+    return "가볍게 시작해 집중 리듬을 만드세요.";
+  }
+  if (hour < 18) {
+    return "지금 풀이 1회가 오늘 학습량을 크게 올려줍니다.";
+  }
+  return "마무리 복습으로 오답 패턴을 정리해 보세요.";
+}
+
+function getResultTone(accuracy: number): string {
+  if (accuracy >= 90) {
+    return "안정적인 점수입니다. 유지가 핵심입니다.";
+  }
+  if (accuracy >= 75) {
+    return "좋은 흐름입니다. 오답 과목만 좁혀서 보완하세요.";
+  }
+  if (accuracy >= 60) {
+    return "기초는 잡혔습니다. 오답노트 재풀이가 효과적입니다.";
+  }
+  return "과목을 좁혀 한 번 더 풀면 점수 회복이 빠릅니다.";
+}
+
+function buildAssetAltText(params: {
+  subjectCode: string;
+  questionNumber: number;
+  questionId: string;
+  assetOrder: number;
+}): string {
+  return `${getSubjectLabel(params.subjectCode)} ${params.questionNumber}번(${params.questionId}) 원문 이미지 ${params.assetOrder}`;
+}
+
 function createEmptyProfileName(): string {
   return "";
 }
@@ -94,6 +128,8 @@ export default function App() {
   const [optionalSelectedCodes, setOptionalSelectedCodes] = useState<string[]>(createInitialOptionalSelection);
   const [subjectPickMode, setSubjectPickMode] = useState<SubjectPickMode>("license-rule");
   const [questionSetMode, setQuestionSetMode] = useState<QuestionSetMode>("year-based");
+  const [configStep, setConfigStep] = useState<ConfigStep>("setup");
+  const [configError, setConfigError] = useState<string | null>(null);
   const [singleSubjectCode, setSingleSubjectCode] = useState<string>("11");
 
   const [submitConfirmOpen, setSubmitConfirmOpen] = useState(false);
@@ -125,6 +161,11 @@ export default function App() {
     }
     return profileData.history.find((item) => item.id === currentAttemptId) ?? null;
   }, [profileData.history, currentAttemptId]);
+
+  const recentYearAttempt = useMemo(
+    () => profileData.history.find((item) => item.mode === "year") ?? null,
+    [profileData.history]
+  );
 
   const currentAttemptQuestionByKey = useMemo(() => {
     const map = new Map<string, SessionQuestion>();
@@ -185,6 +226,8 @@ export default function App() {
     setOptionalSelectedCodes(createInitialOptionalSelection());
     setSubjectPickMode("license-rule");
     setQuestionSetMode("year-based");
+    setConfigStep("setup");
+    setConfigError(null);
     setSingleSubjectCode("11");
     const fallbackYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1]?.year ?? latestYear;
     setSelectedYear(fallbackYear);
@@ -283,6 +326,7 @@ export default function App() {
   };
 
   const handleToggleOptionalSubject = (subjectCode: string) => {
+    setConfigError(null);
     setOptionalSelectedCodes((prev) => {
       if (prev.includes(subjectCode)) {
         return prev.filter((code) => code !== subjectCode);
@@ -295,7 +339,24 @@ export default function App() {
   };
 
   const handleSelectSingleSubject = (subjectCode: string) => {
+    setConfigError(null);
     setSingleSubjectCode(subjectCode);
+  };
+
+  const handleMoveToSubjectsStep = () => {
+    if (questionSetMode === "year-based") {
+      if (!selectedYear) {
+        setConfigError("연도를 선택해 주세요.");
+        return;
+      }
+      if (!variantOptions.includes(selectedVariant)) {
+        setConfigError("시험 형식을 선택해 주세요.");
+        return;
+      }
+    }
+
+    setConfigError(null);
+    setConfigStep("subjects");
   };
 
   const maybeResumeExistingSession = (): boolean => {
@@ -319,7 +380,7 @@ export default function App() {
     }
 
     if (!isSelectionValid) {
-      setNotice("응시유형 규칙에 맞게 과목을 선택해 주세요.");
+      setConfigError("응시유형 규칙에 맞게 과목을 선택해 주세요.");
       return;
     }
 
@@ -337,11 +398,11 @@ export default function App() {
       });
     } else {
       if (!selectedYear) {
-        setNotice("연도를 선택해 주세요.");
+        setConfigError("연도를 선택해 주세요.");
         return;
       }
       if (!variantOptions.includes(selectedVariant)) {
-        setNotice("시험 형식을 선택해 주세요.");
+        setConfigError("시험 형식을 선택해 주세요.");
         return;
       }
       nextSession = createYearBasedSession({
@@ -352,6 +413,49 @@ export default function App() {
         subjectCodes: resolvedSubjectCodes,
       });
     }
+
+    setConfigError(null);
+
+    withState((prev) =>
+      withProfileData(prev, activeProfile.id, (profileState) => ({
+        ...profileState,
+        activeSession: nextSession,
+      }))
+    );
+
+    navigate("/exam");
+  };
+
+  const handleStartRecentSession = () => {
+    if (!activeProfile || !recentYearAttempt) {
+      setNotice("최근 연도/과목 풀이 기록이 없습니다.");
+      return;
+    }
+
+    if (maybeResumeExistingSession()) {
+      return;
+    }
+
+    const subjectCodes = recentYearAttempt.subjectCodes;
+    if (subjectCodes.length === 0) {
+      setNotice("최근 기록의 과목 정보가 없어 시작할 수 없습니다.");
+      return;
+    }
+
+    const nextSession =
+      recentYearAttempt.year && recentYearAttempt.variant
+        ? createYearBasedSession({
+            profileId: activeProfile.id,
+            licenseType: activeProfile.licenseType,
+            year: recentYearAttempt.year,
+            variant: recentYearAttempt.variant,
+            subjectCodes,
+          })
+        : createRandomMixedSession({
+            profileId: activeProfile.id,
+            licenseType: activeProfile.licenseType,
+            subjectCodes,
+          });
 
     withState((prev) =>
       withProfileData(prev, activeProfile.id, (profileState) => ({
@@ -665,6 +769,7 @@ export default function App() {
           <div>
             <h1>{activeProfile.name}</h1>
             <p className="muted">{LICENSE_LABEL_BY_TYPE[activeProfile.licenseType]}</p>
+            <p className="accent-note">{getFocusMessage()}</p>
           </div>
           <button type="button" onClick={() => navigate("/")}>
             프로필 변경
@@ -677,6 +782,16 @@ export default function App() {
             <p>{profileData.activeSession.title}</p>
             <button type="button" onClick={() => navigate("/exam")}>
               이어풀기
+            </button>
+          </article>
+        )}
+
+        {recentYearAttempt && (
+          <article className="alert-card quick-start-card">
+            <strong>최근 설정으로 바로 시작</strong>
+            <p>{recentYearAttempt.title}</p>
+            <button type="button" onClick={handleStartRecentSession}>
+              최근 설정 시작
             </button>
           </article>
         )}
@@ -716,15 +831,32 @@ export default function App() {
           </button>
         </header>
 
+        <details className="help-box">
+          <summary>처음 사용 안내</summary>
+          <p className="muted">1단계에서 문항 구성을 정한 뒤 2단계에서 과목을 선택하면 바로 시작할 수 있습니다.</p>
+        </details>
+
         <div className="section">
-          <h2>문항 구성</h2>
+          <div className="section-row">
+            <h2>1단계 · 문항 구성</h2>
+            {configStep === "subjects" && (
+              <button type="button" onClick={() => setConfigStep("setup")}>
+                이전 단계로
+              </button>
+            )}
+          </div>
+
           <div className="row-inline">
             <label className={`choice-item ${questionSetMode === "year-based" ? "checked" : ""}`}>
               <input
                 type="radio"
                 name="question-set-mode"
                 checked={questionSetMode === "year-based"}
-                onChange={() => setQuestionSetMode("year-based")}
+                onChange={() => {
+                  setQuestionSetMode("year-based");
+                  setConfigError(null);
+                  setConfigStep("setup");
+                }}
               />
               <span>연도 그대로</span>
             </label>
@@ -733,7 +865,11 @@ export default function App() {
                 type="radio"
                 name="question-set-mode"
                 checked={questionSetMode === "all-random"}
-                onChange={() => setQuestionSetMode("all-random")}
+                onChange={() => {
+                  setQuestionSetMode("all-random");
+                  setConfigError(null);
+                  setConfigStep("setup");
+                }}
               />
               <span>전체 섞기</span>
             </label>
@@ -743,13 +879,16 @@ export default function App() {
               ? "선택한 연도/형의 원문 순서로 출제합니다."
               : "선택 과목별로 전체 연도 문항에서 20문항씩 무작위 출제합니다."}
           </p>
-        </div>
 
-        {questionSetMode === "year-based" && (
-          <div className="section">
-            <h2>연도/형</h2>
+          {questionSetMode === "year-based" && (
             <div className="row-inline">
-              <select value={selectedYear} onChange={(event) => setSelectedYear(Number(event.target.value))}>
+              <select
+                value={selectedYear}
+                onChange={(event) => {
+                  setSelectedYear(Number(event.target.value));
+                  setConfigError(null);
+                }}
+              >
                 {YEAR_OPTIONS.map((item) => (
                   <option key={item.year} value={item.year}>
                     {item.year}
@@ -759,7 +898,10 @@ export default function App() {
               {variantOptions.length > 1 ? (
                 <select
                   value={selectedVariant}
-                  onChange={(event) => setSelectedVariant(event.target.value as ExamVariant)}
+                  onChange={(event) => {
+                    setSelectedVariant(event.target.value as ExamVariant);
+                    setConfigError(null);
+                  }}
                 >
                   {variantOptions.map((variant) => (
                     <option key={variant} value={variant}>
@@ -771,92 +913,120 @@ export default function App() {
                 <div className="chip">{EXAM_VARIANT_LABEL[variantOptions[0] ?? "integrated"]}</div>
               )}
             </div>
+          )}
+
+          {configStep === "setup" && (
+            <div className="section-row">
+              <button type="button" onClick={() => navigate("/home")}>
+                취소
+              </button>
+              <button type="button" onClick={handleMoveToSubjectsStep}>
+                다음: 과목 선택
+              </button>
+            </div>
+          )}
+          {configStep === "setup" && configError && (
+            <p className="inline-error" role="alert">
+              {configError}
+            </p>
+          )}
+        </div>
+
+        {configStep === "subjects" && (
+          <div className="section">
+            <h2>2단계 · 과목 선택</h2>
+            <div className="row-inline">
+              <label className={`choice-item ${subjectPickMode === "license-rule" ? "checked" : ""}`}>
+                <input
+                  type="radio"
+                  name="subject-pick-mode"
+                  checked={subjectPickMode === "license-rule"}
+                  onChange={() => {
+                    setSubjectPickMode("license-rule");
+                    setConfigError(null);
+                  }}
+                />
+                <span>응시유형 규칙</span>
+              </label>
+              <label className={`choice-item ${subjectPickMode === "single-subject" ? "checked" : ""}`}>
+                <input
+                  type="radio"
+                  name="subject-pick-mode"
+                  checked={subjectPickMode === "single-subject"}
+                  onChange={() => {
+                    setSubjectPickMode("single-subject");
+                    setConfigError(null);
+                  }}
+                />
+                <span>단일 과목</span>
+              </label>
+            </div>
+
+            {subjectPickMode === "license-rule" ? (
+              <>
+                <p className="muted">필수과목은 자동 포함됩니다.</p>
+                <div className="subject-grid">
+                  {SUBJECTS.map((subject) => {
+                    const isRequired = requiredCodes.includes(subject.code);
+                    const isOptional = OPTIONAL_SUBJECT_CODES.includes(subject.code);
+                    const checked = isRequired || optionalSelectedCodes.includes(subject.code);
+                    const disabled = isRequired || !isOptional;
+
+                    return (
+                      <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          disabled={disabled}
+                          onChange={() => handleToggleOptionalSubject(subject.code)}
+                        />
+                        <span>{subject.name}</span>
+                        {isRequired && <em>필수</em>}
+                      </label>
+                    );
+                  })}
+                </div>
+                <p className="muted">
+                  선택과목 선택 수: {optionalSelectedCodes.length}/{optionalMaxCount}
+                </p>
+              </>
+            ) : (
+              <>
+                <p className="muted">단일 과목 모드는 1과목만 선택해 바로 시작합니다.</p>
+                <div className="subject-grid">
+                  {SUBJECTS.filter((subject) => singleSubjectCandidates.includes(subject.code)).map((subject) => {
+                    const checked = singleSubjectCode === subject.code;
+                    return (
+                      <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
+                        <input
+                          type="radio"
+                          name="single-subject-code"
+                          checked={checked}
+                          onChange={() => handleSelectSingleSubject(subject.code)}
+                        />
+                        <span>{subject.name}</span>
+                      </label>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+            <p className="muted">최종 과목: {getSubjectListText(resolvedSubjectCodes)}</p>
+            {configError && (
+              <p className="inline-error" role="alert">
+                {configError}
+              </p>
+            )}
+            <div className="section-row">
+              <button type="button" onClick={() => setConfigStep("setup")}>
+                이전
+              </button>
+              <button type="button" onClick={handleStartConfiguredSession} disabled={!isSelectionValid}>
+                시작
+              </button>
+            </div>
           </div>
         )}
-
-        <div className="section">
-          <h2>과목 선택</h2>
-          <div className="row-inline">
-            <label className={`choice-item ${subjectPickMode === "license-rule" ? "checked" : ""}`}>
-              <input
-                type="radio"
-                name="subject-pick-mode"
-                checked={subjectPickMode === "license-rule"}
-                onChange={() => setSubjectPickMode("license-rule")}
-              />
-              <span>응시유형 규칙</span>
-            </label>
-            <label className={`choice-item ${subjectPickMode === "single-subject" ? "checked" : ""}`}>
-              <input
-                type="radio"
-                name="subject-pick-mode"
-                checked={subjectPickMode === "single-subject"}
-                onChange={() => setSubjectPickMode("single-subject")}
-              />
-              <span>단일 과목</span>
-            </label>
-          </div>
-
-          {subjectPickMode === "license-rule" ? (
-            <>
-              <p className="muted">필수과목은 자동 포함됩니다.</p>
-              <div className="subject-grid">
-                {SUBJECTS.map((subject) => {
-                  const isRequired = requiredCodes.includes(subject.code);
-                  const isOptional = OPTIONAL_SUBJECT_CODES.includes(subject.code);
-                  const checked = isRequired || optionalSelectedCodes.includes(subject.code);
-                  const disabled = isRequired || !isOptional;
-
-                  return (
-                    <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        disabled={disabled}
-                        onChange={() => handleToggleOptionalSubject(subject.code)}
-                      />
-                      <span>{subject.name}</span>
-                      {isRequired && <em>필수</em>}
-                    </label>
-                  );
-                })}
-              </div>
-              <p className="muted">
-                선택과목 선택 수: {optionalSelectedCodes.length}/{optionalMaxCount}
-              </p>
-            </>
-          ) : (
-            <>
-              <p className="muted">단일 과목 모드는 1과목만 선택해 바로 시작합니다.</p>
-              <div className="subject-grid">
-                {SUBJECTS.filter((subject) => singleSubjectCandidates.includes(subject.code)).map((subject) => {
-                  const checked = singleSubjectCode === subject.code;
-                  return (
-                    <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
-                      <input
-                        type="radio"
-                        name="single-subject-code"
-                        checked={checked}
-                        onChange={() => handleSelectSingleSubject(subject.code)}
-                      />
-                      <span>{subject.name}</span>
-                    </label>
-                  );
-                })}
-              </div>
-            </>
-          )}
-          <p className="muted">최종 과목: {getSubjectListText(resolvedSubjectCodes)}</p>
-        </div>
-
-        <div className="section-row">
-          <button type="button" onClick={() => navigate("/home")}>
-            취소
-          </button>
-          <button type="button" onClick={handleStartConfiguredSession} disabled={!isSelectionValid}>
-            시작
-          </button>
-        </div>
       </section>
     );
   };
@@ -882,6 +1052,9 @@ export default function App() {
 
     const session = profileData.activeSession;
     const unansweredCount = getUnansweredCount(session);
+    const answeredCount = Math.max(0, session.questions.length - unansweredCount);
+    const progressPercent =
+      session.questions.length === 0 ? 0 : Math.round((answeredCount / session.questions.length) * 100);
 
     return (
       <section className="panel panel-wide">
@@ -891,8 +1064,16 @@ export default function App() {
             <p className="muted">
               총 {session.questions.length}문항 · 미응답 {unansweredCount}문항
             </p>
+            <div className="progress-wrap" aria-label="풀이 진행률">
+              <div className="progress-track">
+                <div className="progress-fill" style={{ width: `${progressPercent}%` }} />
+              </div>
+              <span className="progress-text">
+                진행률 {progressPercent}% ({answeredCount}/{session.questions.length})
+              </span>
+            </div>
           </div>
-          <button type="button" onClick={handleRequestSubmit}>
+          <button type="button" className="submit-top-btn" onClick={handleRequestSubmit}>
             제출
           </button>
         </header>
@@ -916,7 +1097,17 @@ export default function App() {
                     .slice()
                     .sort((a, b) => a.order - b.order)
                     .map((asset) => (
-                      <img key={asset.id} src={asset.path} alt={`${question.ref.questionId}-${asset.id}`} loading="lazy" />
+                      <img
+                        key={asset.id}
+                        src={asset.path}
+                        alt={buildAssetAltText({
+                          subjectCode: question.ref.subjectCode,
+                          questionNumber: question.number,
+                          questionId: question.ref.questionId,
+                          assetOrder: asset.order,
+                        })}
+                        loading="lazy"
+                      />
                     ))}
                 </div>
 
@@ -959,6 +1150,13 @@ export default function App() {
               </article>
             );
           })}
+        </div>
+
+        <div className="submit-dock">
+          <p className="muted">미응답 {unansweredCount}문항</p>
+          <button type="button" onClick={handleRequestSubmit}>
+            제출
+          </button>
         </div>
 
         {submitConfirmOpen && (
@@ -1017,7 +1215,7 @@ export default function App() {
         </header>
 
         <div className="stat-grid">
-          <article className="stat-card">
+          <article className="stat-card stat-card-main">
             <h2>전체</h2>
             <p>
               정답 {currentAttempt.gradeSummary.correctCount} · 오답 {currentAttempt.gradeSummary.wrongCount}
@@ -1025,6 +1223,7 @@ export default function App() {
             <p>
               채점문항 {currentAttempt.gradeSummary.totalCounted} · 정답률 {currentAttempt.gradeSummary.accuracy}%
             </p>
+            <p className="accent-note">{getResultTone(currentAttempt.gradeSummary.accuracy)}</p>
           </article>
 
           {currentAttempt.gradeSummary.subjectSummaries.map((summary) => (
@@ -1064,11 +1263,21 @@ export default function App() {
                 {question && (
                   <div className="asset-list">
                     {question.assets
-                      .slice()
-                      .sort((a, b) => a.order - b.order)
-                      .map((asset) => (
-                        <img key={asset.id} src={asset.path} alt={`${result.ref.questionId}-${asset.id}`} loading="lazy" />
-                      ))}
+                    .slice()
+                    .sort((a, b) => a.order - b.order)
+                    .map((asset) => (
+                        <img
+                          key={asset.id}
+                          src={asset.path}
+                          alt={buildAssetAltText({
+                            subjectCode: result.ref.subjectCode,
+                            questionNumber: question.number,
+                            questionId: result.ref.questionId,
+                            assetOrder: asset.order,
+                          })}
+                          loading="lazy"
+                        />
+                    ))}
                   </div>
                 )}
 
@@ -1290,7 +1499,11 @@ export default function App() {
 
   return (
     <main className="app-root">
-      {notice && <div className="toast">{notice}</div>}
+      {notice && (
+        <div className="toast" role="status" aria-live="polite">
+          {notice}
+        </div>
+      )}
       {content}
     </main>
   );
