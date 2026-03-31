@@ -47,6 +47,15 @@ function arraysEqual(a: ChoiceNumber[], b: ChoiceNumber[]): boolean {
   return a.every((value, index) => value === b[index]);
 }
 
+function isCorrectSelection(selected: ChoiceNumber[], effectiveAnswer: ChoiceNumber[]): boolean {
+  if (effectiveAnswer.length <= 1) {
+    return arraysEqual(selected, effectiveAnswer);
+  }
+
+  // 복수 정답 인정 문항: 정답 후보 집합 안에서 하나 이상 고르면 정답으로 본다.
+  return selected.length > 0 && selected.every((value) => effectiveAnswer.includes(value));
+}
+
 export function isAllCorrectSpecial(answer: ChoiceNumber[]): boolean {
   return arraysEqual(sortChoiceNumbers(answer), [1, 2, 3, 4]);
 }
@@ -126,7 +135,7 @@ export function gradeSession(
       };
     }
 
-    const status = arraysEqual(selected, effectiveAnswer) ? "correct" : "wrong";
+    const status = isCorrectSelection(selected, effectiveAnswer) ? "correct" : "wrong";
 
     return {
       questionKey,
