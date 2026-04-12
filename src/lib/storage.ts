@@ -5,8 +5,14 @@ import type {
   AnswerCorrection,
   WrongNoteItem,
   AttemptRecord,
+  ExamSession,
+  SessionQuestion,
+  QuestionGradeResult,
+  QuestionRef,
 } from "../types/app";
+import type { ChoiceNumber } from "../types";
 import { createId } from "./id";
+import { canonicalizeQuestionRef, makeQuestionKey, parseQuestionKey } from "../domain/keys";
 
 const STORAGE_KEY = "life_sports_instructor_app_state";
 const STORAGE_VERSION = 1;
@@ -29,16 +35,80 @@ export function createEmptyAppState(): AppStorageState {
   };
 }
 
+function normalizeQuestionRef(value: QuestionRef): QuestionRef {
+  return canonicalizeQuestionRef(value);
+}
+
+function normalizeAnswersMap(value: unknown): Record<string, ChoiceNumber[]> {
+  if (!value || typeof value !== "object") {
+    return {};
+  }
+
+  const next: Record<string, ChoiceNumber[]> = {};
+  for (const [questionKey, selected] of Object.entries(value as Record<string, ChoiceNumber[]>)) {
+    const parsed = parseQuestionKey(questionKey);
+    const normalizedKey = parsed ? makeQuestionKey(parsed) : questionKey;
+    next[normalizedKey] = Array.isArray(selected) ? selected : [];
+  }
+  return next;
+}
+
+function normalizeSessionQuestion(question: SessionQuestion): SessionQuestion {
+  return {
+    ...question,
+    ref: normalizeQuestionRef(question.ref),
+  };
+}
+
+function normalizeQuestionGradeResult(result: QuestionGradeResult): QuestionGradeResult {
+  const normalizedRef = normalizeQuestionRef(result.ref);
+  return {
+    ...result,
+    ref: normalizedRef,
+    questionKey: makeQuestionKey(normalizedRef),
+  };
+}
+
+function normalizeExamSession(value: ExamSession | null | undefined): ExamSession | null {
+  if (!value) {
+    return null;
+  }
+
+  return {
+    ...value,
+    variant: null,
+    questions: Array.isArray(value.questions) ? value.questions.map(normalizeSessionQuestion) : [],
+    answers: normalizeAnswersMap(value.answers),
+  };
+}
+
+function normalizeAttemptRecord(value: AttemptRecord): AttemptRecord {
+  return {
+    ...value,
+    variant: null,
+    questions: Array.isArray(value.questions) ? value.questions.map(normalizeSessionQuestion) : [],
+    answers: normalizeAnswersMap(value.answers),
+    questionResults: Array.isArray(value.questionResults) ? value.questionResults.map(normalizeQuestionGradeResult) : [],
+  };
+}
+
 function normalizeWrongNotes(items: WrongNoteItem[]): WrongNoteItem[] {
   const map = new Map<string, WrongNoteItem>();
   for (const item of items) {
-    const prev = map.get(item.questionKey);
+    const normalizedRef = normalizeQuestionRef(item.ref);
+    const normalizedKey = makeQuestionKey(normalizedRef);
+    const normalizedItem = {
+      ...item,
+      ref: normalizedRef,
+      questionKey: normalizedKey,
+    };
+    const prev = map.get(normalizedKey);
     if (!prev) {
-      map.set(item.questionKey, item);
+      map.set(normalizedKey, normalizedItem);
       continue;
     }
-    map.set(item.questionKey, {
-      ...item,
+    map.set(normalizedKey, {
+      ...normalizedItem,
       wrongCount: Math.max(prev.wrongCount, item.wrongCount),
       lastWrongAt: prev.lastWrongAt > item.lastWrongAt ? prev.lastWrongAt : item.lastWrongAt,
     });
@@ -49,9 +119,9 @@ function normalizeWrongNotes(items: WrongNoteItem[]): WrongNoteItem[] {
 function sanitizeProfileData(value: unknown): ProfileData {
   const raw = typeof value === "object" && value ? (value as Partial<ProfileData>) : {};
   return {
-    activeSession: raw.activeSession ?? null,
+    activeSession: normalizeExamSession(raw.activeSession ?? null),
     wrongNotes: normalizeWrongNotes(raw.wrongNotes ?? []),
-    history: Array.isArray(raw.history) ? (raw.history as AttemptRecord[]) : [],
+    history: Array.isArray(raw.history) ? raw.history.map((item) => normalizeAttemptRecord(item as AttemptRecord)) : [],
   };
 }
 
@@ -59,7 +129,17 @@ function sanitizeCorrections(value: unknown): Record<string, AnswerCorrection> {
   if (!value || typeof value !== "object") {
     return {};
   }
-  return value as Record<string, AnswerCorrection>;
+
+  const next: Record<string, AnswerCorrection> = {};
+  for (const [questionKey, correction] of Object.entries(value as Record<string, AnswerCorrection>)) {
+    const parsed = parseQuestionKey(questionKey);
+    const normalizedKey = parsed ? makeQuestionKey(parsed) : questionKey;
+    next[normalizedKey] = {
+      ...correction,
+      questionKey: normalizedKey,
+    };
+  }
+  return next;
 }
 
 function ensureState(raw: unknown): AppStorageState {

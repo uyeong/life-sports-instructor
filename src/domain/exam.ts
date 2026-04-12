@@ -3,7 +3,7 @@ import {
   findQuestionByRef,
   getExamTitle,
   listQuestionsBySubjectCode,
-  listQuestionsByYearVariantSubjects,
+  listQuestionsByYearSubjects,
 } from "../data";
 import { makeQuestionKey } from "./keys";
 import { createId } from "../lib/id";
@@ -12,7 +12,6 @@ import type {
   AnswerCorrection,
   AttemptRecord,
   ExamSession,
-  ExamVariant,
   GradeSummary,
   QuestionGradeResult,
   QuestionRef,
@@ -163,10 +162,62 @@ function shuffleList<T>(list: T[]): T[] {
   return copy;
 }
 
-function buildSessionTitle(year: number | null, variant: ExamVariant | null, subjectCodes: string[], modeLabel: string) {
+const RANDOM_MIXED_QUESTION_COUNT = 20;
+const RANDOM_MIXED_MIN_NUMBER = 1;
+const RANDOM_MIXED_MAX_NUMBER = 20;
+const RANDOM_MIXED_BASE_RADIUS = 2;
+
+function clampQuestionNumber(value: number): number {
+  return Math.min(RANDOM_MIXED_MAX_NUMBER, Math.max(RANDOM_MIXED_MIN_NUMBER, value));
+}
+
+function getRandomMixedRange(targetNumber: number, radius: number): { min: number; max: number } {
+  return {
+    min: clampQuestionNumber(targetNumber - radius),
+    max: clampQuestionNumber(targetNumber + radius),
+  };
+}
+
+function listUnusedQuestionsInRange(
+  pool: SessionQuestion[],
+  selectedQuestionKeys: Set<string>,
+  min: number,
+  max: number
+): SessionQuestion[] {
+  return pool.filter((question) => {
+    if (question.number < min || question.number > max) {
+      return false;
+    }
+    return !selectedQuestionKeys.has(makeQuestionKey(question.ref));
+  });
+}
+
+function selectRandomMixedQuestion(params: {
+  pool: SessionQuestion[];
+  targetNumber: number;
+  selectedQuestionKeys: Set<string>;
+}): SessionQuestion | null {
+  const maxExpansion = RANDOM_MIXED_MAX_NUMBER - RANDOM_MIXED_MIN_NUMBER;
+
+  // Prefer nearby question numbers first, then widen until an unused candidate is found.
+  for (let radius = RANDOM_MIXED_BASE_RADIUS; radius <= maxExpansion; radius += 1) {
+    const range = getRandomMixedRange(params.targetNumber, radius);
+    const candidates = listUnusedQuestionsInRange(params.pool, params.selectedQuestionKeys, range.min, range.max);
+    if (candidates.length > 0) {
+      return shuffleList(candidates)[0] ?? null;
+    }
+  }
+
+  const fallbackCandidates = params.pool.filter(
+    (question) => !params.selectedQuestionKeys.has(makeQuestionKey(question.ref))
+  );
+  return shuffleList(fallbackCandidates)[0] ?? null;
+}
+
+function buildSessionTitle(year: number | null, subjectCodes: string[], modeLabel: string) {
   const subjects = subjectCodes.map((code) => SUBJECT_NAME_BY_CODE[code]).join(", ");
-  if (year && variant) {
-    return `${modeLabel} · ${year}년 ${variant.toUpperCase()} · ${subjects}`;
+  if (year) {
+    return `${modeLabel} · ${year}년 · ${subjects}`;
   }
   return `${modeLabel} · ${subjects}`;
 }
@@ -175,20 +226,19 @@ export function createYearBasedSession(params: {
   profileId: string;
   licenseType: LicenseType;
   year: number;
-  variant: ExamVariant;
   subjectCodes: string[];
 }): ExamSession {
-  const questions = listQuestionsByYearVariantSubjects(params.year, params.variant, params.subjectCodes);
+  const questions = listQuestionsByYearSubjects(params.year, params.subjectCodes);
   const modeLabel = "연도/과목 풀이(연도 그대로)";
 
   return {
     id: createId("session"),
     profileId: params.profileId,
     mode: "year",
-    title: buildSessionTitle(params.year, params.variant, params.subjectCodes, modeLabel),
+    title: buildSessionTitle(params.year, params.subjectCodes, modeLabel),
     licenseType: params.licenseType,
     year: params.year,
-    variant: params.variant,
+    variant: null,
     subjectCodes: params.subjectCodes,
     questions,
     answers: {},
@@ -203,18 +253,35 @@ export function createRandomMixedSession(params: {
   subjectCodes: string[];
 }): ExamSession {
   const questions: SessionQuestion[] = [];
+  const selectedQuestionKeys = new Set<string>();
 
   for (const subjectCode of params.subjectCodes) {
     const pool = listQuestionsBySubjectCode(subjectCode);
-    const sampled = shuffleList(pool).slice(0, 20);
-    questions.push(...sampled);
+    const subjectQuestions: SessionQuestion[] = [];
+
+    for (let targetNumber = RANDOM_MIXED_MIN_NUMBER; targetNumber <= RANDOM_MIXED_QUESTION_COUNT; targetNumber += 1) {
+      const selected = selectRandomMixedQuestion({
+        pool,
+        targetNumber,
+        selectedQuestionKeys,
+      });
+
+      if (!selected) {
+        continue;
+      }
+
+      subjectQuestions.push(selected);
+      selectedQuestionKeys.add(makeQuestionKey(selected.ref));
+    }
+
+    questions.push(...subjectQuestions);
   }
 
   return {
     id: createId("session"),
     profileId: params.profileId,
     mode: "year",
-    title: buildSessionTitle(null, null, params.subjectCodes, "연도/과목 풀이(전체 섞기)"),
+    title: buildSessionTitle(null, params.subjectCodes, "연도/과목 풀이(전체 섞기)"),
     licenseType: params.licenseType,
     year: null,
     variant: null,
@@ -344,11 +411,11 @@ export function getQuestionAnswerKind(question: SessionQuestion): "single" | "mu
   return Array.isArray(question.sourceAnswer) ? "multi" : "single";
 }
 
-export function formatExamLabel(year: number | null, variant: ExamVariant | null): string {
-  if (!year || !variant) {
+export function formatExamLabel(year: number | null): string {
+  if (!year) {
     return "-";
   }
-  return getExamTitle(year, variant);
+  return getExamTitle(year);
 }
 
 export function getSubjectLabel(subjectCode: string): string {

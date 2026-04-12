@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  EXAM_VARIANT_LABEL,
   LICENSE_LABEL_BY_TYPE,
   LICENSE_META_LIST,
   OPTIONAL_SUBJECT_CODES,
@@ -42,7 +41,6 @@ import {
 } from "./lib/storage";
 import type {
   ChoiceNumber,
-  ExamVariant,
   Profile,
   SessionQuestion,
   LicenseType,
@@ -50,9 +48,8 @@ import type {
 } from "./types";
 
 type ConfigMode = "year";
-type SubjectPickMode = "license-rule" | "single-subject";
+type SubjectPickMode = "license-rule" | "free-selection";
 type QuestionSetMode = "year-based" | "all-random";
-type ConfigStep = "setup" | "subjects";
 
 const MODE_LABEL: Record<ConfigMode | "wrong-note", string> = {
   year: "연도/과목 풀이",
@@ -131,15 +128,13 @@ export default function App() {
   const [newProfileLicenseType, setNewProfileLicenseType] = useState<LicenseType>("professional-2");
   const [renameDraftById, setRenameDraftById] = useState<Record<string, string>>({});
 
-  const latestYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1]?.year ?? 2025;
+  const latestYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1] ?? 2025;
   const [selectedYear, setSelectedYear] = useState<number>(latestYear);
-  const [selectedVariant, setSelectedVariant] = useState<ExamVariant>("integrated");
   const [optionalSelectedCodes, setOptionalSelectedCodes] = useState<string[]>(createInitialOptionalSelection);
   const [subjectPickMode, setSubjectPickMode] = useState<SubjectPickMode>("license-rule");
   const [questionSetMode, setQuestionSetMode] = useState<QuestionSetMode>("year-based");
-  const [configStep, setConfigStep] = useState<ConfigStep>("setup");
   const [configError, setConfigError] = useState<string | null>(null);
-  const [singleSubjectCode, setSingleSubjectCode] = useState<string>("11");
+  const [freeSelectedSubjectCodes, setFreeSelectedSubjectCodes] = useState<string[]>(["11"]);
 
   const [submitConfirmOpen, setSubmitConfirmOpen] = useState(false);
   const [editingCorrectionKey, setEditingCorrectionKey] = useState<string | null>(null);
@@ -189,23 +184,17 @@ export default function App() {
 
   const requiredCodes = activeProfile ? getRequiredSubjectCodes(activeProfile.licenseType) : [];
   const optionalMaxCount = activeProfile ? getOptionalMaxCount(activeProfile.licenseType) : 0;
-  const singleSubjectCandidates = SUBJECTS.map((subject) => subject.code);
   const resolvedSubjectCodes = activeProfile
-    ? subjectPickMode === "single-subject"
-      ? singleSubjectCode
-        ? [singleSubjectCode]
-        : []
+    ? subjectPickMode === "free-selection"
+      ? SUBJECTS.filter((subject) => freeSelectedSubjectCodes.includes(subject.code)).map((subject) => subject.code)
       : resolveSubjectCodes(activeProfile.licenseType, optionalSelectedCodes)
     : [];
 
   const isSelectionValid = activeProfile
-    ? subjectPickMode === "single-subject"
-      ? Boolean(singleSubjectCode)
+    ? subjectPickMode === "free-selection"
+      ? freeSelectedSubjectCodes.length > 0
       : isValidSelection(activeProfile.licenseType, optionalSelectedCodes)
     : false;
-
-  const yearOption = YEAR_OPTIONS.find((item) => item.year === selectedYear) ?? null;
-  const variantOptions = yearOption?.variants ?? [];
 
   useEffect(() => {
     saveAppState(state);
@@ -235,22 +224,11 @@ export default function App() {
     setOptionalSelectedCodes(createInitialOptionalSelection());
     setSubjectPickMode("license-rule");
     setQuestionSetMode("year-based");
-    setConfigStep("setup");
     setConfigError(null);
-    setSingleSubjectCode("11");
-    const fallbackYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1]?.year ?? latestYear;
+    setFreeSelectedSubjectCodes(["11"]);
+    const fallbackYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1] ?? latestYear;
     setSelectedYear(fallbackYear);
   }, [route.path, activeProfile, latestYear]);
-
-  useEffect(() => {
-    if (variantOptions.length === 0) {
-      setSelectedVariant("integrated");
-      return;
-    }
-    if (!variantOptions.includes(selectedVariant)) {
-      setSelectedVariant(variantOptions[0]);
-    }
-  }, [selectedVariant, variantOptions]);
 
   const withState = (updater: (prev: typeof state) => typeof state) => {
     setState((prev) => updater(prev));
@@ -347,25 +325,11 @@ export default function App() {
     });
   };
 
-  const handleSelectSingleSubject = (subjectCode: string) => {
+  const handleToggleFreeSubject = (subjectCode: string) => {
     setConfigError(null);
-    setSingleSubjectCode(subjectCode);
-  };
-
-  const handleMoveToSubjectsStep = () => {
-    if (questionSetMode === "year-based") {
-      if (!selectedYear) {
-        setConfigError("연도를 선택해 주세요.");
-        return;
-      }
-      if (!variantOptions.includes(selectedVariant)) {
-        setConfigError("시험 형식을 선택해 주세요.");
-        return;
-      }
-    }
-
-    setConfigError(null);
-    setConfigStep("subjects");
+    setFreeSelectedSubjectCodes((prev) =>
+      prev.includes(subjectCode) ? prev.filter((code) => code !== subjectCode) : [...prev, subjectCode]
+    );
   };
 
   const maybeResumeExistingSession = (): boolean => {
@@ -389,7 +353,11 @@ export default function App() {
     }
 
     if (!isSelectionValid) {
-      setConfigError("응시유형 규칙에 맞게 과목을 선택해 주세요.");
+      setConfigError(
+        subjectPickMode === "free-selection"
+          ? "자유 과목 선택에서는 1개 이상 과목을 선택해 주세요."
+          : "응시유형 규칙에 맞게 과목을 선택해 주세요."
+      );
       return;
     }
 
@@ -410,15 +378,10 @@ export default function App() {
         setConfigError("연도를 선택해 주세요.");
         return;
       }
-      if (!variantOptions.includes(selectedVariant)) {
-        setConfigError("시험 형식을 선택해 주세요.");
-        return;
-      }
       nextSession = createYearBasedSession({
         profileId: activeProfile.id,
         licenseType: activeProfile.licenseType,
         year: selectedYear,
-        variant: selectedVariant,
         subjectCodes: resolvedSubjectCodes,
       });
     }
@@ -451,20 +414,18 @@ export default function App() {
       return;
     }
 
-    const nextSession =
-      recentYearAttempt.year && recentYearAttempt.variant
-        ? createYearBasedSession({
-            profileId: activeProfile.id,
-            licenseType: activeProfile.licenseType,
-            year: recentYearAttempt.year,
-            variant: recentYearAttempt.variant,
-            subjectCodes,
-          })
-        : createRandomMixedSession({
-            profileId: activeProfile.id,
-            licenseType: activeProfile.licenseType,
-            subjectCodes,
-          });
+    const nextSession = recentYearAttempt.year
+      ? createYearBasedSession({
+          profileId: activeProfile.id,
+          licenseType: activeProfile.licenseType,
+          year: recentYearAttempt.year,
+          subjectCodes,
+        })
+      : createRandomMixedSession({
+          profileId: activeProfile.id,
+          licenseType: activeProfile.licenseType,
+          subjectCodes,
+        });
 
     withState((prev) =>
       withProfileData(prev, activeProfile.id, (profileState) => ({
@@ -705,6 +666,21 @@ export default function App() {
     return map;
   }, [profileData.wrongNotes]);
 
+  const configGuideMessage = (() => {
+    if (subjectPickMode === "free-selection") {
+      if (freeSelectedSubjectCodes.length === 0) {
+        return "과목을 1개 이상 선택해 주세요.";
+      }
+      return "선택한 과목 조건이 충족되었습니다.";
+    }
+
+    if (optionalSelectedCodes.length < optionalMaxCount) {
+      return `선택과목 ${optionalSelectedCodes.length}/${optionalMaxCount}`;
+    }
+
+    return "응시유형 규칙이 충족되었습니다.";
+  })();
+
   const renderEntryPage = () => (
     <section className="panel panel-wide">
       <h1>스포츠지도사 문제풀이</h1>
@@ -833,7 +809,7 @@ export default function App() {
         <header className="section-row">
           <div>
             <h1>{MODE_LABEL[configMode]}</h1>
-            <p className="muted">응시유형 규칙에 맞춰 과목을 선택하세요.</p>
+            <p className="muted">문항 구성, 연도, 과목을 한 화면에서 조합해 바로 시작할 수 있습니다.</p>
           </div>
           <button type="button" onClick={() => navigate("/home")}>
             홈
@@ -842,18 +818,11 @@ export default function App() {
 
         <details className="help-box">
           <summary>처음 사용 안내</summary>
-          <p className="muted">1단계에서 문항 구성을 정한 뒤 2단계에서 과목을 선택하면 바로 시작할 수 있습니다.</p>
+          <p className="muted">출제 방식과 과목 조건을 맞추면 바로 시작할 수 있습니다.</p>
         </details>
 
         <div className="section">
-          <div className="section-row">
-            <h2>1단계 · 문항 구성</h2>
-            {configStep === "subjects" && (
-              <button type="button" onClick={() => setConfigStep("setup")}>
-                이전 단계로
-              </button>
-            )}
-          </div>
+          <h2>문항 구성</h2>
 
           <div className="row-inline">
             <label className={`choice-item ${questionSetMode === "year-based" ? "checked" : ""}`}>
@@ -864,7 +833,6 @@ export default function App() {
                 onChange={() => {
                   setQuestionSetMode("year-based");
                   setConfigError(null);
-                  setConfigStep("setup");
                 }}
               />
               <span>연도 그대로</span>
@@ -877,7 +845,6 @@ export default function App() {
                 onChange={() => {
                   setQuestionSetMode("all-random");
                   setConfigError(null);
-                  setConfigStep("setup");
                 }}
               />
               <span>전체 섞기</span>
@@ -885,8 +852,8 @@ export default function App() {
           </div>
           <p className="muted">
             {questionSetMode === "year-based"
-              ? "선택한 연도/형의 원문 순서로 출제합니다."
-              : "선택 과목별로 전체 연도 문항에서 20문항씩 무작위 출제합니다."}
+              ? "선택한 연도의 대표 원문 순서로 출제합니다."
+              : "선택 과목별로 전체 연도 문항에서 20문항씩 번호 구간 기반으로 출제합니다."}
           </p>
 
           {questionSetMode === "year-based" && (
@@ -898,144 +865,105 @@ export default function App() {
                   setConfigError(null);
                 }}
               >
-                {YEAR_OPTIONS.map((item) => (
-                  <option key={item.year} value={item.year}>
-                    {item.year}
+                {YEAR_OPTIONS.map((year) => (
+                  <option key={year} value={year}>
+                    {year}
                   </option>
                 ))}
               </select>
-              {variantOptions.length > 1 ? (
-                <select
-                  value={selectedVariant}
-                  onChange={(event) => {
-                    setSelectedVariant(event.target.value as ExamVariant);
-                    setConfigError(null);
-                  }}
-                >
-                  {variantOptions.map((variant) => (
-                    <option key={variant} value={variant}>
-                      {EXAM_VARIANT_LABEL[variant]}
-                    </option>
-                  ))}
-                </select>
-              ) : (
-                <div className="chip">{EXAM_VARIANT_LABEL[variantOptions[0] ?? "integrated"]}</div>
-              )}
             </div>
           )}
+        </div>
 
-          {configStep === "setup" && (
-            <div className="section-row">
-              <button type="button" onClick={() => navigate("/home")}>
-                취소
-              </button>
-              <button type="button" onClick={handleMoveToSubjectsStep}>
-                다음: 과목 선택
-              </button>
-            </div>
+        <div className="section">
+          <h2>과목 선택</h2>
+          <div className="row-inline">
+            <label className={`choice-item ${subjectPickMode === "license-rule" ? "checked" : ""}`}>
+              <input
+                type="radio"
+                name="subject-pick-mode"
+                checked={subjectPickMode === "license-rule"}
+                onChange={() => {
+                  setSubjectPickMode("license-rule");
+                  setConfigError(null);
+                }}
+              />
+              <span>응시유형 규칙</span>
+            </label>
+            <label className={`choice-item ${subjectPickMode === "free-selection" ? "checked" : ""}`}>
+              <input
+                type="radio"
+                name="subject-pick-mode"
+                checked={subjectPickMode === "free-selection"}
+                onChange={() => {
+                  setSubjectPickMode("free-selection");
+                  setConfigError(null);
+                }}
+              />
+              <span>자유 과목 선택</span>
+            </label>
+          </div>
+
+            {subjectPickMode === "license-rule" ? (
+              <>
+                <p className="muted">필수과목은 자동 포함되며, 선택과목 수가 맞아야 시작할 수 있습니다.</p>
+                <div className="subject-grid">
+                {SUBJECTS.map((subject) => {
+                  const isRequired = requiredCodes.includes(subject.code);
+                  const isOptional = OPTIONAL_SUBJECT_CODES.includes(subject.code);
+                  const checked = isRequired || optionalSelectedCodes.includes(subject.code);
+                  const disabled = isRequired || !isOptional;
+
+                  return (
+                    <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        disabled={disabled}
+                        onChange={() => handleToggleOptionalSubject(subject.code)}
+                      />
+                      <span>{subject.name}</span>
+                      {isRequired && <em>필수</em>}
+                    </label>
+                    );
+                  })}
+                </div>
+              </>
+            ) : (
+              <>
+                <p className="muted">과목을 1개 이상 직접 골라 바로 시작할 수 있습니다.</p>
+              <div className="subject-grid">
+                {SUBJECTS.map((subject) => {
+                  const checked = freeSelectedSubjectCodes.includes(subject.code);
+                  return (
+                    <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() => handleToggleFreeSubject(subject.code)}
+                      />
+                      <span>{subject.name}</span>
+                    </label>
+                  );
+                })}
+              </div>
+            </>
           )}
-          {configStep === "setup" && configError && (
+          <p className={`inline-guide ${isSelectionValid ? "success" : ""}`}>{configGuideMessage}</p>
+          {configError && (
             <p className="inline-error" role="alert">
               {configError}
             </p>
           )}
-        </div>
-
-        {configStep === "subjects" && (
-          <div className="section">
-            <h2>2단계 · 과목 선택</h2>
-            <div className="row-inline">
-              <label className={`choice-item ${subjectPickMode === "license-rule" ? "checked" : ""}`}>
-                <input
-                  type="radio"
-                  name="subject-pick-mode"
-                  checked={subjectPickMode === "license-rule"}
-                  onChange={() => {
-                    setSubjectPickMode("license-rule");
-                    setConfigError(null);
-                  }}
-                />
-                <span>응시유형 규칙</span>
-              </label>
-              <label className={`choice-item ${subjectPickMode === "single-subject" ? "checked" : ""}`}>
-                <input
-                  type="radio"
-                  name="subject-pick-mode"
-                  checked={subjectPickMode === "single-subject"}
-                  onChange={() => {
-                    setSubjectPickMode("single-subject");
-                    setConfigError(null);
-                  }}
-                />
-                <span>단일 과목</span>
-              </label>
-            </div>
-
-            {subjectPickMode === "license-rule" ? (
-              <>
-                <p className="muted">필수과목은 자동 포함됩니다.</p>
-                <div className="subject-grid">
-                  {SUBJECTS.map((subject) => {
-                    const isRequired = requiredCodes.includes(subject.code);
-                    const isOptional = OPTIONAL_SUBJECT_CODES.includes(subject.code);
-                    const checked = isRequired || optionalSelectedCodes.includes(subject.code);
-                    const disabled = isRequired || !isOptional;
-
-                    return (
-                      <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
-                        <input
-                          type="checkbox"
-                          checked={checked}
-                          disabled={disabled}
-                          onChange={() => handleToggleOptionalSubject(subject.code)}
-                        />
-                        <span>{subject.name}</span>
-                        {isRequired && <em>필수</em>}
-                      </label>
-                    );
-                  })}
-                </div>
-                <p className="muted">
-                  선택과목 선택 수: {optionalSelectedCodes.length}/{optionalMaxCount}
-                </p>
-              </>
-            ) : (
-              <>
-                <p className="muted">단일 과목 모드는 1과목만 선택해 바로 시작합니다.</p>
-                <div className="subject-grid">
-                  {SUBJECTS.filter((subject) => singleSubjectCandidates.includes(subject.code)).map((subject) => {
-                    const checked = singleSubjectCode === subject.code;
-                    return (
-                      <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
-                        <input
-                          type="radio"
-                          name="single-subject-code"
-                          checked={checked}
-                          onChange={() => handleSelectSingleSubject(subject.code)}
-                        />
-                        <span>{subject.name}</span>
-                      </label>
-                    );
-                  })}
-                </div>
-              </>
-            )}
-            <p className="muted">최종 과목: {getSubjectListText(resolvedSubjectCodes)}</p>
-            {configError && (
-              <p className="inline-error" role="alert">
-                {configError}
-              </p>
-            )}
-            <div className="section-row">
-              <button type="button" onClick={() => setConfigStep("setup")}>
-                이전
-              </button>
-              <button type="button" onClick={handleStartConfiguredSession} disabled={!isSelectionValid}>
-                시작
-              </button>
-            </div>
+          <div className="section-row">
+            <button type="button" onClick={() => navigate("/home")}>
+              취소
+            </button>
+            <button type="button" onClick={handleStartConfiguredSession} disabled={!isSelectionValid}>
+              시작
+            </button>
           </div>
-        )}
+        </div>
       </section>
     );
   };
@@ -1299,7 +1227,7 @@ export default function App() {
 
                 {result.isAllCorrectSpecial && editingCorrectionKey === result.questionKey ? (
                   <div className="correction-box">
-                    <p className="muted">정답 보정(연도/형/문항 단위, 전체 프로필 공통 적용)</p>
+                    <p className="muted">정답 보정(연도/문항 단위, 전체 프로필 공통 적용)</p>
                     <div className="choice-row">
                       {[1, 2, 3, 4].map((choice) => {
                         const choiceValue = choice as ChoiceNumber;
@@ -1418,7 +1346,7 @@ export default function App() {
                 정답 {attempt.gradeSummary.correctCount} / {attempt.gradeSummary.totalCounted} ({attempt.gradeSummary.accuracy}%)
               </p>
               <p className="muted">과목: {getSubjectListText(attempt.subjectCodes)}</p>
-              <p className="muted">시험: {formatExamLabel(attempt.year, attempt.variant)}</p>
+              <p className="muted">시험: {formatExamLabel(attempt.year)}</p>
             </div>
             <div className="row-actions">
               <button type="button" onClick={() => navigate("/result", { attemptId: attempt.id })}>

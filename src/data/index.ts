@@ -1,53 +1,29 @@
-import exam2021A from "./2021-2nd-written-a.json";
-import exam2021B from "./2021-2nd-written-b.json";
-import exam2022A from "./2022-2nd-written-a.json";
-import exam2022B from "./2022-2nd-written-b.json";
-import exam2023A from "./2023-2nd-written-a.json";
-import exam2023B from "./2023-2nd-written-b.json";
-import exam2024A from "./2024-2nd-written-a.json";
-import exam2024B from "./2024-2nd-written-b.json";
+import exam2021 from "./2021-2nd-written.json";
+import exam2022 from "./2022-2nd-written.json";
+import exam2023 from "./2023-2nd-written.json";
+import exam2024 from "./2024-2nd-written.json";
 import exam2025 from "./2025-2nd-written.json";
 import type { WrittenExam } from "../types";
-import type { ExamVariant, QuestionRef, SessionQuestion } from "../types/app";
-
-export interface YearOption {
-  year: number;
-  variants: ExamVariant[];
-}
+import type { QuestionRef, SessionQuestion } from "../types/app";
+import { canonicalizeQuestionRef } from "../domain/keys";
 
 const WRITTEN_EXAMS = [
-  exam2021A,
-  exam2021B,
-  exam2022A,
-  exam2022B,
-  exam2023A,
-  exam2023B,
-  exam2024A,
-  exam2024B,
+  exam2021,
+  exam2022,
+  exam2023,
+  exam2024,
   exam2025,
 ] as WrittenExam[];
-
-function parseVariant(value: string): ExamVariant {
-  if (value === "A") {
-    return "a";
-  }
-  if (value === "B") {
-    return "b";
-  }
-  return "integrated";
-}
 
 export interface ExamMeta {
   examId: string;
   year: number;
-  variant: ExamVariant;
   title: string;
 }
 
 export const EXAM_META_LIST: ExamMeta[] = WRITTEN_EXAMS.map((exam) => ({
   examId: exam.id,
   year: exam.year,
-  variant: parseVariant(exam.type),
   title: exam.title,
 }));
 
@@ -56,48 +32,29 @@ export const EXAM_BY_ID = WRITTEN_EXAMS.reduce<Record<string, WrittenExam>>((acc
   return acc;
 }, {});
 
-export const YEAR_OPTIONS: YearOption[] = EXAM_META_LIST.reduce<YearOption[]>((acc, meta) => {
-  const existing = acc.find((item) => item.year === meta.year);
-  if (existing) {
-    if (!existing.variants.includes(meta.variant)) {
-      existing.variants.push(meta.variant);
-    }
-    return acc;
-  }
-  acc.push({ year: meta.year, variants: [meta.variant] });
-  return acc;
-}, []).sort((a, b) => a.year - b.year);
+export const YEAR_OPTIONS: number[] = EXAM_META_LIST.map((meta) => meta.year).sort((a, b) => a - b);
 
-for (const item of YEAR_OPTIONS) {
-  item.variants.sort((a, b) => {
-    const order: Record<ExamVariant, number> = { a: 1, b: 2, integrated: 3 };
-    return order[a] - order[b];
-  });
-}
-
-export function findExamByYearVariant(year: number, variant: ExamVariant): WrittenExam | null {
-  const targetMeta = EXAM_META_LIST.find((meta) => meta.year === year && meta.variant === variant);
-  if (!targetMeta) {
-    return null;
-  }
-  return EXAM_BY_ID[targetMeta.examId] ?? null;
+export function findExamByYear(year: number): WrittenExam | null {
+  const targetMeta = EXAM_META_LIST.find((meta) => meta.year === year);
+  return targetMeta ? EXAM_BY_ID[targetMeta.examId] ?? null : null;
 }
 
 export function findQuestionByRef(ref: QuestionRef): SessionQuestion | null {
-  const exam = EXAM_BY_ID[ref.examId];
+  const normalizedRef = canonicalizeQuestionRef(ref);
+  const exam = EXAM_BY_ID[normalizedRef.examId];
   if (!exam) {
     return null;
   }
-  const subject = exam.subjects.find((item) => item.code === ref.subjectCode);
+  const subject = exam.subjects.find((item) => item.code === normalizedRef.subjectCode);
   if (!subject) {
     return null;
   }
-  const question = subject.questions.find((item) => item.id === ref.questionId);
+  const question = subject.questions.find((item) => item.id === normalizedRef.questionId);
   if (!question) {
     return null;
   }
   return {
-    ref,
+    ref: normalizedRef,
     number: question.number,
     prompt: question.prompt,
     options: question.options,
@@ -127,12 +84,8 @@ export function listQuestionsBySubjectCode(subjectCode: string): SessionQuestion
   return questions;
 }
 
-export function listQuestionsByYearVariantSubjects(
-  year: number,
-  variant: ExamVariant,
-  subjectCodes: string[]
-): SessionQuestion[] {
-  const exam = findExamByYearVariant(year, variant);
+export function listQuestionsByYearSubjects(year: number, subjectCodes: string[]): SessionQuestion[] {
+  const exam = findExamByYear(year);
   if (!exam) {
     return [];
   }
@@ -157,9 +110,9 @@ export function listQuestionsByYearVariantSubjects(
   return questions;
 }
 
-export function getExamTitle(year: number, variant: ExamVariant): string {
-  const exam = findExamByYearVariant(year, variant);
-  return exam ? exam.title : `${year}년 ${variant}`;
+export function getExamTitle(year: number): string {
+  const exam = findExamByYear(year);
+  return exam ? exam.title : `${year}년`;
 }
 
 export { WRITTEN_EXAMS };

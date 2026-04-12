@@ -1,4 +1,4 @@
-import type { ExamVariant, LicenseType } from "../types/app";
+import type { LicenseType } from "../types/app";
 
 export interface SubjectMeta {
   code: string;
@@ -70,9 +70,3 @@ export const LICENSE_LABEL_BY_TYPE = LICENSE_META_LIST.reduce<Record<string, str
   acc[meta.type] = meta.label;
   return acc;
 }, {});
-
-export const EXAM_VARIANT_LABEL: Record<ExamVariant, string> = {
-  a: "A형",
-  b: "B형",
-  integrated: "통합",
-};
