@@ -24,6 +24,8 @@ SUBJECTS = [
     ("03", "노인체육론"),
 ]
 
+UNIT_TOP_MARGIN = 45.0
+
 QSTART_RE = re.compile(r"(?m)^\s*(\d{1,2})\.(?!\d)\s*")
 WORD_QNUM_RE = re.compile(r"^([1-9]|1\d|20)\.$")
 OPT_MARKERS = ["①", "②", "③", "④"]
@@ -285,7 +287,7 @@ def parse_questions_from_text(doc: fitz.Document) -> list[dict[str, object]]:
 
     actual_order = [subject["code"] for subject in subjects]
     expected_order = [code for code, _ in SUBJECTS]
-    if actual_order != expected_order:
+    if actual_order != expected_order[: len(actual_order)]:
         raise ValueError(f"과목 순서 불일치: {actual_order}")
 
     return subjects
@@ -324,12 +326,16 @@ def unit_bounds(page: fitz.Page, col: str) -> tuple[float, float, float, float]:
     x_mid = width / 2
 
     if col == "L":
-        return (20.0, 70.0, x_mid - 12.0, page.rect.height - 45.0)
-    return (x_mid + 12.0, 70.0, width - 20.0, page.rect.height - 45.0)
+        return (20.0, UNIT_TOP_MARGIN, x_mid - 12.0, page.rect.height - 45.0)
+    return (x_mid + 12.0, UNIT_TOP_MARGIN, width - 20.0, page.rect.height - 45.0)
 
 
-def collect_start_events(doc: fitz.Document, unit_subject: dict[tuple[int, str], str]) -> dict[str, list[StartEvent]]:
-    by_subject: dict[str, list[StartEvent]] = {code: [] for code, _ in SUBJECTS}
+def collect_start_events(
+    doc: fitz.Document,
+    unit_subject: dict[tuple[int, str], str],
+    subject_codes: list[str],
+) -> dict[str, list[StartEvent]]:
+    by_subject: dict[str, list[StartEvent]] = {code: [] for code in subject_codes}
 
     for page_index, page in enumerate(doc):
         width = page.rect.width
@@ -344,7 +350,7 @@ def collect_start_events(doc: fitz.Document, unit_subject: dict[tuple[int, str],
             number = int(match.group(1))
             if not (1 <= number <= 20):
                 continue
-            if y0 < 70 or y0 > page.rect.height - 60:
+            if y0 < UNIT_TOP_MARGIN or y0 > page.rect.height - 60:
                 continue
 
             col = None
@@ -374,7 +380,7 @@ def collect_start_events(doc: fitz.Document, unit_subject: dict[tuple[int, str],
         by_subject[code].sort(key=lambda ev: (ev.unit_index, ev.y, ev.x))
 
     selected: dict[str, list[StartEvent]] = {}
-    for code, _ in SUBJECTS:
+    for code in subject_codes:
         events = by_subject[code]
         picks: list[StartEvent] = []
         cursor = 0
@@ -574,11 +580,12 @@ def main() -> None:
 
     with fitz.open(pdf_path) as doc:
         subjects = parse_questions_from_text(doc)
+        subject_codes = [subject["code"] for subject in subjects]
         unit_subject = detect_subject_by_unit(doc)
-        start_events = collect_start_events(doc, unit_subject)
+        start_events = collect_start_events(doc, unit_subject, subject_codes)
 
         all_segments: dict[str, list[SegmentBox]] = {}
-        for code, _ in SUBJECTS:
+        for code in subject_codes:
             segs = build_segments_for_subject(doc, start_events[code])
             all_segments.update(segs)
 

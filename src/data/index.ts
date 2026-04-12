@@ -1,3 +1,4 @@
+import exam2020 from "./2020-2nd-written.json";
 import exam2021 from "./2021-2nd-written.json";
 import exam2022 from "./2022-2nd-written.json";
 import exam2023 from "./2023-2nd-written.json";
@@ -8,6 +9,7 @@ import type { QuestionRef, SessionQuestion } from "../types/app";
 import { canonicalizeQuestionRef } from "../domain/keys";
 
 const WRITTEN_EXAMS = [
+  exam2020,
   exam2021,
   exam2022,
   exam2023,
@@ -37,6 +39,14 @@ export const YEAR_OPTIONS: number[] = EXAM_META_LIST.map((meta) => meta.year).so
 export function findExamByYear(year: number): WrittenExam | null {
   const targetMeta = EXAM_META_LIST.find((meta) => meta.year === year);
   return targetMeta ? EXAM_BY_ID[targetMeta.examId] ?? null : null;
+}
+
+export function listAvailableSubjectCodesByYear(year: number): string[] {
+  const exam = findExamByYear(year);
+  if (!exam) {
+    return [];
+  }
+  return exam.subjects.map((subject) => subject.code);
 }
 
 export function findQuestionByRef(ref: QuestionRef): SessionQuestion | null {

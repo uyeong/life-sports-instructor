@@ -5,7 +5,7 @@ import {
   OPTIONAL_SUBJECT_CODES,
   SUBJECTS,
 } from "./constants/domain";
-import { YEAR_OPTIONS } from "./data";
+import { listAvailableSubjectCodesByYear, YEAR_OPTIONS } from "./data";
 import {
   createAttemptFromSession,
   createRandomMixedSession,
@@ -184,16 +184,23 @@ export default function App() {
 
   const requiredCodes = activeProfile ? getRequiredSubjectCodes(activeProfile.licenseType) : [];
   const optionalMaxCount = activeProfile ? getOptionalMaxCount(activeProfile.licenseType) : 0;
+  const availableSubjectCodesForSelectedYear =
+    questionSetMode === "year-based" ? listAvailableSubjectCodesByYear(selectedYear) : SUBJECTS.map((subject) => subject.code);
+  const availableSubjectCodeSet = new Set(availableSubjectCodesForSelectedYear);
   const resolvedSubjectCodes = activeProfile
     ? subjectPickMode === "free-selection"
       ? SUBJECTS.filter((subject) => freeSelectedSubjectCodes.includes(subject.code)).map((subject) => subject.code)
       : resolveSubjectCodes(activeProfile.licenseType, optionalSelectedCodes)
     : [];
+  const unavailableResolvedSubjectCodes =
+    questionSetMode === "year-based"
+      ? resolvedSubjectCodes.filter((subjectCode) => !availableSubjectCodeSet.has(subjectCode))
+      : [];
 
   const isSelectionValid = activeProfile
     ? subjectPickMode === "free-selection"
-      ? freeSelectedSubjectCodes.length > 0
-      : isValidSelection(activeProfile.licenseType, optionalSelectedCodes)
+      ? freeSelectedSubjectCodes.length > 0 && unavailableResolvedSubjectCodes.length === 0
+      : isValidSelection(activeProfile.licenseType, optionalSelectedCodes) && unavailableResolvedSubjectCodes.length === 0
     : false;
 
   useEffect(() => {
@@ -229,6 +236,15 @@ export default function App() {
     const fallbackYear = YEAR_OPTIONS[YEAR_OPTIONS.length - 1] ?? latestYear;
     setSelectedYear(fallbackYear);
   }, [route.path, activeProfile, latestYear]);
+
+  useEffect(() => {
+    if (questionSetMode !== "year-based") {
+      return;
+    }
+
+    setOptionalSelectedCodes((prev) => prev.filter((code) => availableSubjectCodeSet.has(code)));
+    setFreeSelectedSubjectCodes((prev) => prev.filter((code) => availableSubjectCodeSet.has(code)));
+  }, [questionSetMode, selectedYear]);
 
   const withState = (updater: (prev: typeof state) => typeof state) => {
     setState((prev) => updater(prev));
@@ -667,6 +683,10 @@ export default function App() {
   }, [profileData.wrongNotes]);
 
   const configGuideMessage = (() => {
+    if (questionSetMode === "year-based" && unavailableResolvedSubjectCodes.length > 0) {
+      return `${selectedYear}년 데이터에 없는 과목: ${getSubjectListText(unavailableResolvedSubjectCodes)}`;
+    }
+
     if (subjectPickMode === "free-selection") {
       if (freeSelectedSubjectCodes.length === 0) {
         return "과목을 1개 이상 선택해 주세요.";
@@ -912,7 +932,8 @@ export default function App() {
                   const isRequired = requiredCodes.includes(subject.code);
                   const isOptional = OPTIONAL_SUBJECT_CODES.includes(subject.code);
                   const checked = isRequired || optionalSelectedCodes.includes(subject.code);
-                  const disabled = isRequired || !isOptional;
+                  const isAvailable = availableSubjectCodeSet.has(subject.code);
+                  const disabled = isRequired || !isOptional || (questionSetMode === "year-based" && !isAvailable);
 
                   return (
                     <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
@@ -924,6 +945,7 @@ export default function App() {
                       />
                       <span>{subject.name}</span>
                       {isRequired && <em>필수</em>}
+                      {!isRequired && questionSetMode === "year-based" && !isAvailable && <em>연도 없음</em>}
                     </label>
                     );
                   })}
@@ -935,14 +957,17 @@ export default function App() {
               <div className="subject-grid">
                 {SUBJECTS.map((subject) => {
                   const checked = freeSelectedSubjectCodes.includes(subject.code);
+                  const isAvailable = availableSubjectCodeSet.has(subject.code);
                   return (
                     <label key={subject.code} className={`subject-item ${checked ? "checked" : ""}`}>
                       <input
                         type="checkbox"
                         checked={checked}
+                        disabled={questionSetMode === "year-based" && !isAvailable}
                         onChange={() => handleToggleFreeSubject(subject.code)}
                       />
                       <span>{subject.name}</span>
+                      {questionSetMode === "year-based" && !isAvailable && <em>연도 없음</em>}
                     </label>
                   );
                 })}
